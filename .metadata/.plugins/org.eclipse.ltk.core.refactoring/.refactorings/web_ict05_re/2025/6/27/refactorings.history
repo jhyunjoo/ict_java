@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete 2 elements from project &apos;web_ict05_re&apos;&#x0D;&#x0A;- Original project: &apos;web_ict05_re&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     01_basic_re.html&#x0D;&#x0A;     02_basic_re.html" description="Delete elements" element1="src/main/webapp/html5/02_basic_re.html" element2="src/main/webapp/html5/01_basic_re.html" elements="0" flags="589830" id="org.eclipse.jdt.ui.delete" resources="2" stamp="1751271677277" subPackages="false" version="1.0"/>
+</session>

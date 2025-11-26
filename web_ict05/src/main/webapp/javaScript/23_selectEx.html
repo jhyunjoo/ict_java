@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>텍스트 입력상자와 리스트박스</title>
+<style>
+	fieldset {
+		max-width: 250px;
+	}
+</style>
+<script type="text/javascript">
+
+	function select() {
+		// alert창에 좋아하는 과일을 출력(단, '과일을 선택하세요.'라는 항복이 아닐떄)
+		if(document.myForm.fruit.value) {
+			alert("좋아하는 과일 : " + document.myForm.fruit.value);
+		}
+	}
+
+</script>
+</head>
+<body>
+	<form name="myForm" action="#" method="post">
+		<fieldset>
+			<legend> Select 객체 예제 </legend>
+			<select name="fruit" onchange="select()">
+				<option value="">과일을 선택하세요.</option>
+				<option value="메론">메론</option>
+				<option value="복숭아">복숭아</option>
+				<option value="단감">단감</option>
+				<option value="홍시">홍시</option>
+				<option value="귤">귤</option>
+				<option value="체리">체리</option>
+				<option value="블루베리">블루베리</option>
+				<option value="망고">망고</option>
+			</select>
+		</fieldset>
+	</form>
+</body>
+</html>

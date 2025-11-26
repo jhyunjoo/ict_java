@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>라디오 / 체크박스</title>
+<style>
+	fieldset {
+		/* {속성명 : 속성값} */
+		max-width: 300px;	/* 최대폭 */
+		/* margin : 바깥 여백, padding : 안쪽 여백 */
+		margin : 15px 10px;	/* 바깥여백 => 상하여백:15px 좌우여백:10px */
+	}
+	
+	legend {
+		font-size: 18px;	/* 글자 크기 */
+		font-weight: bold;	/* 글자 굵기 */
+		color: green;	/* 글자색 */
+	}
+	
+	label {
+		font-size: 14px;	/* 글자 크기 */
+		font-weight: bold;	/* 글자 굵기 */
+		width: 120px;		/* 너비 */
+	}
+</style>
+</head>
+<body>
+	
+	<h3> 라디오 / 체크박스 </h3>
+	
+	<form action="#" method="post">
+		<fieldset>
+			<legend>수강과목 <small>(1과목 선택가능)</small></legend>
+			<table>
+				<tr>
+					<td><label><input type="radio" name="conversation" value="low" checked> 영어회화(초급) </label></td>
+				</tr>
+				<tr>
+					<td><label><input type="radio" name="conversation" value="middle"> 영어회화(중급) </label></td>
+				</tr>
+				<tr>
+					<td><label><input type="radio" name="conversation" value="high"> 영어회화(고급) </label></td>
+				</tr>
+			</table>
+		</fieldset>	
+		
+		<fieldset>
+			<legend>관심분야 <small>(다수 선택가능)</small></legend>
+			<table>
+				<tr>
+					<td><label><input type="checkbox" name="Language" value="grammer"> 문법 </label></td>				
+				</tr>
+				<tr>
+					<td><label><input type="checkbox" name="Language" value="voca"> 어휘 </label></td>				
+				</tr>
+				<tr>
+					<td><label><input type="checkbox" name="Language" value="conv"> 회화 </label></td>				
+				</tr>
+				<tr>
+					<td><label><input type="checkbox" name="Language" value="listening"> 듣기 </label></td>				
+				</tr>			
+			</table>
+		</fieldset>
+		
+		<fieldset>
+			<legend> 선호색상 </legend>
+			<table>
+				<tr>
+					<td><label><input type="color" id="preColor" value="#ff0000"></label></td>
+				</tr>
+			</table>
+		</fieldset>
+	</form>
+	
+</body>
+</html>

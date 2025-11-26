@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>제이쿼리 배열 관련 메서드 - $.map() / $.grep() 메서드 => 매우 중요</title>
+<script type="text/javascript" src="js/jquery-3.7.1.min.js"></script>
+<script type="text/javascript">
+
+	$(function() {
+		// JSON 기본형 : {"속성1":값1, "속성2":값2,  "속성3":값3, ..}
+	
+		let sampleData = [ {id : 1, name : "김태희", salary : 1000}
+						, {id : 2, name : "장나라", salary : 2000}
+						, {id : 3, name : "소지섭", salary : 3000}
+						, {id : 4, name : "유느님", salary : 4000}
+				   		];
+		
+		// 1) 1번 아이디의 정보 출력
+		let result1 = $.map(sampleData, function(item) {
+			if(item.id == 1) {
+				return {id : item.id, name: item.name, salary: item.salary};
+			}
+		});
+		console.log("result1 => ", result1);
+		// 0: {id: 1, name: '김태희', salary: 1000}
+		// length: 1
+		
+		// 2) 전체 정보 출력
+		let result2 = $.map(sampleData, function(item) {
+			return item;
+		});
+		console.log("전체 => ", result2);
+		// 0: {id: 1, name: '김태희', salary: 1000}
+		// 1: {id: 2, name: '장나라', salary: 2000}
+		// 2: {id: 3, name: '소지섭', salary: 3000}
+		// 3: {id: 4, name: '유느님', salary: 4000}
+		// length: 4
+		
+		// 3) 각 항복의 id, 이름만 출력
+		let result3 = $.map(sampleData, function(item) {
+			return {id : item.id , name : item.name};
+		});
+		console.log("id, name => " , result3);
+		// 0: {id: 1, name: '김태희'}
+		// 1: {id: 2, name: '장나라'}
+		// 2: {id: 3, name: '소지섭'}
+		// 3: {id: 4, name: '유느님'}
+		// length: 4
+		
+		// 4) salary가 2000이상인 항복의 id, name, salary 출력
+		let result4 = $.map(sampleData, function(item) {
+			if(item.salary >= 2000) {
+				return item;
+			}
+		});
+		console.log("2000이상 => ", result4);
+		// 1: {id: 2, name: '장나라', salary: 2000}
+		// 2: {id: 3, name: '소지섭', salary: 3000}
+		// 3: {id: 4, name: '유느님', salary: 4000}
+		// length: 3
+		
+		// 5) salary에서 100원을 공제한후 항복의 id,name, salary 출력
+		let result5 = $.map(sampleData, function(item){
+			return {id : item.id, name: item.name, salary: item.salary - 100};
+		});
+		console.log("100원 공제 => ", result5);
+		// 0: {id: 1, name: '김태희', salary: 1100}
+		// 1: {id: 2, name: '장나라', salary: 2100}
+		// 2: {id: 3, name: '소지섭', salary: 3100}
+		// 3: {id: 4, name: '유느님', salary: 4100}
+		// length: 4
+	});
+
+</script>
+</head>
+<body>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>함수 => 중요</title>
+<script type="text/javascript">
+
+	/* 
+		직접 접근
+		document.getElementById("id명"); => id명을 이용해서 직접 접근
+	*/
+	let num = 1;
+	function gallery(direct) { // direct : 방향
+		//alert("gallery");
+		let imgTag = document.getElementById("photo");
+		if(direct) { // direct 가 1 : 참 => "다음"
+			if (num == 10) return;
+			num++;
+			// 속성추가 : setAttribute("속성명", "속성값");
+			imgTag.setAttribute("src", "../images/css3/js_img/pic_" + num + ".jpg");		
+		} else { // direct 가 0 : 거짓 => "이전"
+			if (num == 1) return;
+			num--;
+			imgTag.setAttribute("src", "../images/css3/js_img/pic_" + num + ".jpg");
+		}
+		
+	}
+	
+	
+</script>
+</head>
+<body>
+	<div id="galleryZone">
+		<p>
+			<img src='../images/css3/js_img/pic_1.jpg' width='200px' height='300px' id='photo'>
+		</p>
+		
+		<p>
+			<button onclick = "gallery(0)">이전</button>
+			<button onclick = "gallery(1)">다음</button>
+		</p>
+	</div>
+</body>
+</html>

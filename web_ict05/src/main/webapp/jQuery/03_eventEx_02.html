@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>event - focus() / blur()</title>
+<script type="text/javascript" src="js/jquery-3.7.1.min.js"></script>
+<script type="text/javascript">
+
+	$(function() {
+		// focus() : 포커스 생성
+		// blur() : 포커스 사라짐
+		
+		$("#divInput > input[type='text']").focus(function() {
+			$("#result").html("아이디 포커스 생성!!");		// javaScript에서 innerHTML과 같은 역활
+		});
+		
+		$("#divInput > input[type='text']").blur(function() {
+			$("#result").html("아이디 포커스 사라짐!!");
+		});
+		
+		$("#divInput > input[type='password']").focus(function() {
+			$("#result").html("비밀번호 포커스 생성!!");
+		});
+		$("#divInput > input[type='password']").blur(function() {
+			$("#result").html("비밀번호 포커스 사라짐!!");
+		});
+	});
+	
+</script>
+</head>
+<body>
+	<h3> event - focus() / blur() </h3>
+	
+	<div id="divInput">
+		아이디 : <input type="text" size="20" placeholder="아이디 입력"><br>
+		비밀번호 : <input type="password" size="20" placeholder="비밀번호 입력"><br>
+	</div>
+	
+	<h3> 결과 </h3>
+	<div id="result"> 결과 출력 위치</div>
+</body>
+</html>

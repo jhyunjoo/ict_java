@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>폼과 관련된 태그들</title>
+<style>
+	fieldset {
+		/* {속성명 : 속성값} */
+		max-width: 600px;	/* 최대폭 */
+		/* margin : 바깥 여백, padding : 안쪽 여백 */
+		margin : 15px 10px;	/* 바깥여백 => 상하여백:15px 좌우여백:10px */
+	}
+	
+	legend {
+		font-size: 18px;	/* 글자 크기 */
+		font-weight: bold;	/* 글자 굵기 */
+		color: green;	/* 글자색 */
+	}
+	
+	label {
+		font-size: 14px;	/* 글자 크기 */
+		font-weight: bold;	/* 글자 굵기 */
+		width: 120px;		/* 너비 */
+	}
+</style>
+
+<script type="text/javascript">
+	function zipcodeSearch() {
+		alert("우편번호를 입력하세요!!");
+	}
+</script>
+
+</head>
+<body>
+	
+	<h3>폼과 관련된 태그들</h3>
+	
+	<form action="#" method="post">
+		<fieldset>
+			<legend>검색</legend>
+			<table>
+				<tr>
+					<!-- input type="submit" 이면 action 에서 지정한 페이지로 이동한다. -->
+					<td><input type="search"></td>
+					<td><input type="submit" value="검색"></td>
+				</tr>
+			</table>
+		</fieldset>
+		
+		<fieldset>
+			<legend>우편번호 검색</legend>
+			<table>
+				<tr>
+					<td colspan="2">
+						<!-- input type="button" 이면 action 에서 지정한 페이지로 이동하지 않는다. 자바스크립트로 핸들링 -->
+						<input type="button" value="우편번호 검색" onClick="zipcodeSearch()"> <!-- 버튼 클릭 시 zipcodeSearch() 함수 호출 -->
+					</td>
+				</tr>
+			</table>
+		</fieldset>
+		
+		<fieldset>
+			<legend>파일 첨부하기</legend>
+			<table>
+				<tr>
+					<!-- '파일선택' 버튼을 클릭 => 파일열기 창에서 원하는 파일을 선택해서 가져온다. "선택된 파일 없음" => 선택된 파일명으로 바뀜 -->
+					<td><input type="file" name="attachFile"></td>
+				</tr>
+			</table>
+		</fieldset>
+		
+		<fieldset>
+			<legend> 조회 기간 선택 </legend>
+			<table>
+				<tr>
+					<td><label for="startMonth"> 현재월 </label></td>
+					<td><input type="month" id="startMonth" value="2025-07"></td>
+				</tr>
+				<tr>
+					<td><label for="startDay"> 현재일 </label></td>
+					<td><input type="date" id="startDay"> ~ </td>
+					
+					<td><label for="endDay"> 종료일 </label></td>
+					<td><input type="date" id="endDay"> </td>
+				</tr>
+				<tr>
+					<td><label for="startWeek"> 개강주 </label></td>
+					<td><input type="week" id="startWeek"></td>
+				</tr>
+				<tr>
+					<td><label for="startTime"> 시작시간 </label></td>
+					<td><input type="time" id="startTime"> ~ </td>
+					
+					<td><label for="endTime"> 종료시간 </label></td>
+					<td><input type="time" id="endTime"> </td>
+				</tr>
+			</table>
+		</fieldset>
+	</form>
+	
+</body>
+</html>

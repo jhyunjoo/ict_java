@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>펜션자바</title>
+<style>
+nav ul li {
+	display: inline-block; /* 한줄로 변경 */
+	margin: 20px; /* margin : 요소가느이 공백(바깥쪽여백) */
+}
+
+ul {
+	background-color: #4682b4; /* 배경색 */
+	text-align: center; /* 가운데 정렬 */
+}
+
+table, th, td {
+	border: 1px solid black; /* 선두께 선종류(실선) 선색깔 */
+	border-collapse: collapse; /* 중복되는 테두리를 한줄로 표시 */
+	padding: 10px; /* 안쪽 여백 */
+	color: #191970; /* 글자색 */
+}
+
+thead, tbody, tfoot {
+	/* 속석명 : 값 */
+	background-color: #f0f8ff;
+}
+
+a {
+	text-decoration: none; /* 링크 밑줄 없애기 */
+	color: black; /* 글자색 */
+	font-weight: bold; /* 글자 : 굵게 */
+}
+</style>
+</head>
+<body>
+
+	<!-- 구글 : 펜션자바 > 지역별 베스트 펜션 > 인기펜션 > 펜션 들어오기 > 상세페이지 참고 -->
+
+	<!-- https://www.pensionzava.com/ -->
+	<!-- 10장. 시멘틱 태그 + 3장. id 속성으로 문서내 연결앵커 만들기  -->
+	<!-- 문서 구조를 위한 HTML 시멘틱 태그 -->
+
+	<!-- 1. header : 머리말 지정하기(사이트의 제목, 메뉴, 로고, 검색창) -->
+	<header>
+		<h3>펜션 예약하기</h3>
+		<!-- 2. nav : 문서를 연결하는 네비게이션 링크 => 주로 메뉴 -->
+		<nav>
+			<ul id="menu">
+				<li><a href="#menu1">펜션소개</a></li>
+				<li><a href="#menu2">부대시설</a></li>
+				<li><a href="#menu3">이용/취소안내</a></li>
+				<li><a href="#menu4">위치안내</a></li>
+				<li><a href="#menu5">커뮤니티</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<!-- 3-1. section : 컨텐츠 영역을 나타낸다. 주제별로 컨테츠를 묶을 때 사용한다. -->
+	<!-- 3-2. article -->
+	<section>
+		<article>
+			<br> <br>
+			<hr>
+			<br>
+			<!-- ///////////////////////////////// -->
+			<center>
+				<h3>
+					<a id="menu1">펜션소개</a>
+				</h3>
+			</center>
+			<center>
+				<table border="1" width="900px">
+					<tr>
+						<td rowspan="8" width="40%">
+							<!-- 이미지 우클릭 > 이미지 주소 복사 --> <img
+							src="https://www.pensionzava.com/_psjava/_data/ykpension/info/PSJ-1397095400_0.jpg"
+							width="100%">
+						</td>
+					</tr>
+					<tr>
+						<td>펜션주소</td>
+						<td>경기도 양평군 단월면 명성리 610-2</td>
+					</tr>
+					<tr>
+						<td>예약문의</td>
+						<td>1661-3148 (월 ~ 금 9시 - 12시, 오후 1시 ~ 6시)</td>
+					</tr>
+					<tr>
+						<td>입/퇴실안내</td>
+						<td>입실 오후 3시부터, 퇴실 낮 12시까지</td>
+					</tr>
+					<tr>
+						<td>픽업여부</td>
+						<td>가능(부대시설 참조)</td>
+					</tr>
+					<tr>
+						<td>할인이벤트</td>
+						<td>2%적립, 최대 34%할인</td>
+					</tr>
+					<tr>
+						<td>카드이벤트</td>
+						<td>무이자할부 (하나,현대,국민,신한,삼성,비씨,NH카드)</td>
+					</tr>
+					<tr>
+						<td>부대시설</td>
+						<td>카페,세미나실,개별테라스바베큐</td>
+					</tr>
+					<tr>
+						<td colspan="3">
+							<div align="center">
+								<input type="button" value="에약하기"> <input type="button"
+									value="에약확인/취소">
+							</div>
+						</td>
+					</tr>
+				</table>
+			</center>
+			<p>
+				<a href="#menu"> [ 메뉴로 ] </a>
+			</p>
+			<hr>
+			<br>
+			<!-- ----------------------------------------- -->
+
+			<center>
+				<h3>
+					<a id="menu2"> 부대시설 </a>
+				</h3>
+			</center>
+			<pre>
+			<font color="#4682b4"><b>입∙퇴실시간 안내</b></font> 
+			입실시간 ﻿: ﻿오후 ﻿3﻿시 이후 
+			퇴실시간 ﻿: ﻿오전 ﻿12﻿시 이전
+			
+			<font color="#4682b4"><b>﻿추가요금</b></font> ﻿
+			영아:추가요금 10,000원
+			유아:추가요금 10,000원
+			초등학생~성인:﻿﻿추가요금 20,000원﻿
+
+
+			<font color="#4682b4"><b>[바베큐]</b></font> 
+			숯+그릴 비용: 4인 기준 ﻿10,000﻿원 입니다.
+			개인 테라스에서 바베큐를 이용이 가능합니다.
+			실외바베큐장이 따로 마련되어 있습니다.﻿
+
+
+			<font color="#4682b4"><b>[카페]</b></font>
+			커피와 다양한 종류의 차가 준비되어 있습니다.﻿
+			인터넷사용이 가능합니다.﻿
+
+
+			<font color="#4682b4"><b>[DVD﻿]</b></font> 
+			무료대여 해드립니다.
+
+
+			<font color="#4682b4"><b>[레포츠]</b></font> 
+			겨울에는 대명 비발디파크에서 보드,스키 이용가능
+			﻿(펜션에서 10분거리)﻿
+
+
+			여름에는 오션월드 파도풀장에서 시원한 물놀이가능
+			﻿(오션월드 할인권제공)﻿
+
+
+			<font color="#4682b4"><b>[픽업서비스]</b></font> 
+			비발디파크에서 픽업가능
+			﻿(성수기,주말에는 픽업서비스가 불가함)﻿
+
+			<font color="#cd5c5c">
+			예약완료시 핸드폰으로 펜션관리자 연락처가 전송됩니다.
+			찾아가는길 및 픽업장소와 픽업시간은 펜션관리자와 상의하시면 됩니다.﻿﻿ 
+			</font>
+			</pre>
+			<p>
+				<a href="#menu"> [ 메뉴로 ]</a>
+			</p>
+			<hr>
+			<br>
+			<!-- ----------------------------------------- -->
+
+			<center>
+				<h3>
+					<a id="menu3"> 이용/취소안내 </a>
+				</h3>
+			</center>
+			<p>
+			<pre>
+			<font color="darkcyan"><b>■ 이용시 유의사항</b></font>
+
+        	 - 펜션 연락처는 예약과 동시에 고객님의 핸드폰 번호로 자동 발송됩니다.
+        	 - 예약완료 문자를 전송받지 못한 경우 꼭 고객센터로 연락주시기 바랍니다 (1661-3148)
+        	 - 펜션자바에 등록된 펜션은 펜션주가 직접 운영하는 펜션입니다.
+        	 - 펜션자바는 통신판매 중계자로써, 현장에서 일어나는 일에 대해 책임을 지지 않습니다.
+         
+        	 <font color="darkcyan"><b>■ 취소 환불규정</b></font>
+         
+       		  - 펜션자바에서 예약 취소 시에는 기간에 따라 취소수수료가 부과되므로 예약 시 신중히 이용해 주세요.
+      		  - 예약 변경을 위한 취소 시에도 취소수수료가 부과됩니다.
+      		  - 예약 취소 시 결제금액에서 취소수수료를 제외한 금액만 환불됩니다.
+      	  	  - 취소수수료가 100%인 경우 전액 환불되지 않습니다.
+        	  - 예약 당일 취소 시에도 숙박 이용일 기준대로 취소수수료가 적용됩니다.
+        	  - 펜션자바는 건전한 예약문화 조성을 위하여 아래와 같이 취소수수료를 부과합니다.
+        	  - 아래 환불규정은 소비자보호법보다 우선합니다.
+			</pre>
+			</p>
+			<p>
+				<a href="#menu"> [ 메뉴로 ]</a>
+			</p>
+			<hr>
+			<br>
+			<!-- ----------------------------------------- -->
+
+			<center>
+				<h3>
+					<a id="menu4"> 위치안내 </a>
+				</h3>
+			</center>
+			<p>
+			<pre>
+	<font color="darkcyan"><b>1. 서울권</b></font>
+
+	제1코스: 서울 - 팔당대교 - 양평(6번 국도) - 용문터널(6번 국도) - 대명 비발디파크 이정표(70번 지방도) - 단우러명성터널(70번 지방도) - 
+	대명 비발디파크 입구 삼거리(입구에서 왼쪽 방향) - S오일 주유소(1km) - 바이더웨이 앞 좌회전 - 다리 건너 계속 우측으로 1.5km 정도 들어오시면 미끄라트 펜션
+
+	<font color="darkcyan"><b>2. 경상권</b></font>
+
+	대구(부산 - 경부고속도로 - 금호분기점) - 중앙고속도로 - 홍천IC 양평방향(44번 국도) - 용문 - 단월(터널) - 대명 비발디파크 입구 삼거리(입구에서 왼쪽 방향)
+	 - S오일 주유소(1km) - 바이더웨이 앞 좌회전 - 다리 건너 계속 우측으로 1.5km 정도 들어오시면 미끄라트 펜션
+
+	<font color="darkcyan"><b>3. 충청 및 호남권</b></font>
+
+	대전 화덕분기점 - 중부고속도로 - 동서울 톨게이트 - 하남IC - 팔당대교 - 양평(6번 국도) - 용문 - 단월(터널) - 대명 비발디파크 입구 삼거리(입구에서 왼쪽 방향)
+	 - S오일 주유소(1km) - 바이더웨이 앞 좌회전 - 다리 건너 계속 우측으로 1.5km 정도 들어오시면 미끄라트 펜션
+			
+			</pre>
+			</p>
+			<p>
+				<a href="#menu"> [ 메뉴로 ]</a>
+			</p>
+			<hr>
+			<br>
+			<!-- ----------------------------------------- -->
+			
+			<center>
+				<h3>
+					<a id="menu5"> 커뮤니티 </a>
+				</h3>
+			</center>
+			<p>
+			<center>
+			<table width = "900px">
+				<thead>
+					<tr>
+						<th>번호</th>
+						<th>제목</th>
+						<th>작성자</th>
+						<th>작성일자</th>
+						<th>조회</th>
+					</tr>
+				</thead>
+				<tbody align="center">
+					<tr>
+						<td>7</td>
+						<td align="left">두번째 방문펜션</td>
+						<td>**희</td>
+						<td>2024-03-04</td>
+						<td>6800</td>
+					</tr>
+					<tr>
+						<td>6</td>
+						<td align="left">복층객실 머무른 가족입니다.</td>
+						<td>**영</td>
+						<td>2018-03-14</td>
+						<td>6975</td>
+					</tr>
+					<tr>
+						<td>5</td>
+						<td align="left">1박2일의 휴가. 미끄라트~~</td>
+						<td>**미</td>
+						<td>2017-08-07</td>
+						<td>8413</td>
+					</tr>
+					<tr>
+						<td>4</td>
+						<td align="left">1박2일의 휴가. 미끄라트~~</td>
+						<td>**미</td>
+						<td>2017-08-07</td>
+						<td>8289</td>
+					</tr>
+					<tr>
+						<td>3</td>
+						<td align="left">8월 뜨거운 여름에 다녀간 커플입니다.</td>
+						<td>**이</td>
+						<td>2014-09-29</td>
+						<td>3609</td>
+					</tr>
+					<tr>
+						<td>2</td>
+						<td align="left">왠만하면 후기 안남기는데.. 너무 좋았어요</td>
+						<td>**해</td>
+						<td>2014-07-06</td>
+						<td>4029</td>
+					</tr>
+					<tr>
+						<td>1</td>
+						<td align="left"> 추천합니다!</td>
+						<td>*떤</td>
+						<td>2015-12-29</td>
+						<td>4601</td>
+					</tr>
+				</tbody>
+			</table>
+			</center>
+			</p>
+			<p>
+				<a href="#menu"> [ 메뉴로 ]</a>
+			</p>
+			<hr>
+			<br>
+			<!-- ----------------------------------------- -->
+		</article>
+	</section>
+
+	<!-- 4.aside : 본문 이외의 내용 표시 -->
+	<!-- 5.footer : 제작정보와 저작권 내용을 표시 -->
+	<pre>
+	<img src="https://www.pensionzava.com/_psjava/renewal/img/common/blogo.jpg">   <img src="https://www.pensionzava.com/_psjava/renewal/img/common/copyright.jpg">
+	</pre>
+</body>
+</html>

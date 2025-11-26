@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>배열</title>
+<script type="text/javascript">
+	/*
+	배열 - Array 객체이다.
+	        - 여러 타입의 데이터가 섞여 저장될 수 있다.
+	        
+	방법1. let 배열명 = new Array();
+	       배열명[0] = 값1;
+	       배열명[1] = 값2;
+	       배열명[2] = 값3;
+	       배열명[n-1] = 값n;
+	
+	 방법2. let 배열명 = new Array(값1, 값2, 값3, .. 값n);
+	 방법3. let 배열명 = [값1, 값2, 값3, .. 값n];
+	*/
+	
+	document.write("== 방법1. let 배열명 = new Array(); ==<br>" );
+	let arr1 = new Array();
+	arr1[0] = "봄";
+	arr1[1] = "여름";
+	arr1[2] = "가을";
+	arr1[3] = "겨울";
+	arr1[4] = 1101;
+	arr1[5] = true;
+	arr1[6] = Number("312");
+	
+	document.write("== [for문으로 출력] ==<br>");
+	for(let i = 0; i < 7; i++) {
+		document.write("arrr1[" + i + "] : " + arr1[i] + "<br>");
+	}
+	document.write("<br>");
+	/*
+    for in 반복문 출력 =>
+    for(let 인덱스 in 배열명) {
+       document.write(배열명[인덱스]+ "<br>");
+    }
+    
+    cf) 자바의 향상된 for문
+    for(자료형 변수명 : 배열명) {
+       System.out.println(변수명);
+    }
+    */
+    
+    // for in 반복문 출력
+    document.write("== [for문으로 출력] ==<br>");
+	for(let i in arr1) {
+		document.write("arr1[" + i + "] : " + arr1[i] + "<br>");
+	}
+    
+	
+    document.write("---------------------------------------------------------<br><br>");
+    document.write("=== 방법2. let 배열명 = new Array(값1, 값2, 값3, .. 값n); ===<br>");
+    let arr2 = new Array("여름", 1101, true, Number(5));
+    
+    document.write("== [for문으로 출력] ==<br>");
+    for(let i = 0; i < arr2.length; i++) {
+    	document.write(arr2[i] + "<br>");
+    }
+    
+    document.write("== [for in 반복문 출력] ==<br>");
+    for(let i in arr2) {
+    	document.write(arr2[i] + "<br>");
+    }
+    
+    
+    document.write("---------------------------------------------------------<br><br>");
+    document.write("=== 방법3. let 배열명 = [값1, 값2, 값3, .. 값n]; ===<br>");
+    let arr3 = ["여름", 1101, true, Number(5)];
+    
+    document.write("== [for문으로 출력] ==<br>");
+    for(let i = 0; i < arr3.length; i++) {
+    	document.write(arr3[i] + "<br>");
+    }
+    
+    document.write("== [for in 반복문 출력] ==<br>");
+    for(let i in arr3) {
+    	document.write(arr3[i] + "<br>");
+    }
+    
+</script>
+</head>
+<body>
+
+</body>
+</html>

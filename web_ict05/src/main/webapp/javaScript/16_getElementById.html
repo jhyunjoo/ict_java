@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>innerHTML 활용</title>
+<script type="text/javascript">
+
+	/* 
+		직접 접근
+		document.getElementById("id명"); => id명을 이용해서 직접 접근
+		document.getElemenstByTagName(태그); => 태그 이용해서 직접 접근
+		document.getElementsByName(태그의 name); => 태그의 name 이용해서 직접 접근
+		document.getElementsByClassName("class명"); => class 속성을 이용해서 직접 접근
+	*/
+	
+	function callChange() {
+		// alert("innerHTML 활용~..~");
+		
+		let firstP = document.getElementById("firstP");
+		firstP.innerHTML = "나의 인형 <br> <img src='../images/css3/8장/pic3.jpg'>";
+	}
+	
+	
+</script>
+</head>
+<body>
+	<h3> innerHTML 활용</h3>
+	<hr>
+	<p id = "firstP" style="color : red" onclick = "callChange()">
+		여기를 <span style="color : blue">클릭</span>하세요.
+	</p>
+</body>
+</html>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;BookDTO.java&apos; to &apos;jsp_ict05/src/main/java/useBean&apos;&#x0D;&#x0A;- Original project: &apos;jdbc_pj_book&apos;&#x0D;&#x0A;- Destination element: &apos;jsp_ict05/src/main/java/useBean&apos;&#x0D;&#x0A;- Original element: &apos;jdbc.mvc.dto.BookDTO.java&apos;" description="Copy compilation unit" destination="=jsp_ict05/src\/main\/java&lt;useBean" element1="/src&lt;jdbc.mvc.dto{BookDTO.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1753172488260" units="1" version="1.0"/>
+</session>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>login</title>
+<script type="text/javascript">
+	// 
+	
+	 /*
+	   1. 변수값 초기화
+	      id="hong", pwd="hong1234";
+	   2. id, pwd 값을 입력받는다.(prompt 활용)
+	   
+	   3. id가 일치했을 때
+	      1) 비밀번호가 일치했을 때
+	      => "~님 반갑습니다." 경고창 출력
+	                페이지 이동 : location.href="이동페이지"; 05_loginOK.html
+	                
+	      2) 비밀번호가 불일치했을 때
+	         => "비밀번호가 일치하지 않습니다." 경고창 출력
+	                   페이지 이동 : location.href="이동페이지"; 05_loginNG.html
+	       
+	       id가 불일치했을 때
+	       => "id가 일치하지 않습니다." 경고창 출력
+	       페이지 이동 : location.href="이동페이지"; 05_loginNG.html
+	*/
+	
+	const id = "hong";
+	const pwd = "hong1234";
+	
+	const input_id = prompt("아이디를 입력해주세요.","");
+	const input_pwd = prompt("비밀번호를 입력해주세요.","");
+	
+	// id가 일치했을 때
+	if(id == input_id) {
+		// 비밀번호가 일치했을 때
+		if(pwd == input_pwd) {
+			alert(input_id + "님 반갑습니다.");
+			location.href="05_loginOK.html";
+		} else {	// 비밀번호가 불일치했을때
+			alert("비밀번호가 일치하지 않습니다.");
+			location.href="05_loginNG.html";
+		}
+	} else {	// 아이디가 불일치했을 때
+		alert("id가 일치하지 않습니다");
+		location.href="05_loginNG.html";
+	}
+	
+	
+</script>
+</head>
+<body>
+	
+</body>
+</html>

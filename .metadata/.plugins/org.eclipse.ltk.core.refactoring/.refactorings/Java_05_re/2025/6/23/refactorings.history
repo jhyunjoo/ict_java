@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;ch07_re._04_SamasungTV&apos; to &apos;_04_SamsungTV&apos;&#x0D;&#x0A;- Original project: &apos;Java_05_re&apos;&#x0D;&#x0A;- Original element: &apos;ch07_re._04_SamasungTV&apos;&#x0D;&#x0A;- Renamed element: &apos;ch07_re._04_SamsungTV&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;_04_SamasungTV&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;ch07_re{_04_SamasungTV.java[_04_SamasungTV" matchStrategy="1" name="_04_SamsungTV" qualified="false" references="true" similarDeclarations="false" stamp="1749028074237" textual="false" version="1.0"/>
+</session>

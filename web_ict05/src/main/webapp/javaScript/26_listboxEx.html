@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>동적으로 변하는 리스트 만들기</title>
+<style>
+	fieldset {
+		max-width: 300px;
+	}
+</style>
+<script type="text/javascript">
+
+	function select_city() {
+		// alert("도시명을 선택하세요.");
+		let seoul_gu = new Array("성동구", "마포구", "강남구", "영등포구", "강서구", "관악구", "은평구", "노원구", "동대문구", "서대문구");
+		let incheon_gu = new Array("남동구", "서구", "계양구", "중구", "연수구", "미추홀구", "동구", "부평구");
+		
+		let cities = document.myForm.city.value;
+		let gus = document.myForm.gu;
+		
+		if(cities == "서울") {
+			gus.options.length = 0;
+			gus.options[0] = new Option("구를 선택하세요.", "");
+			
+			// seoul_gu 배열의 길이만큼 for문을 돌면서 new Option("text", value);
+			for (let i = 0; i < seoul_gu.length; i++) {
+				gus.options[gus.length] = new Option(seoul_gu[i], seoul_gu[i]);
+			}
+		} else if(cities == "인천") {
+			gus.options.length = 0;
+			gus.options[0] = new Option("구를 선택하세요.", "");
+			
+			for (let i = 0; i < incheon_gu.length; i++) {
+				gus.options[gus.length] = new Option(incheon_gu[i], incheon_gu[i]);
+			}
+			
+		} else {
+			alert("도시명을 선택하세요.");
+		}
+	}
+	
+	function select_gu() {
+		// alert("구를 선택하세요.");
+		let cities = document.myForm.city.value;
+		let gus = document.myForm.gu.value;
+		
+		// 결과가 있으면 cities와 gus를 alert창에 출력하고, 없으면 "구를 선택하세요." 출력
+		if (cities && gus) {
+			alert("도시 : " + cities + ", 구 : " + gus);
+		} else {
+			alert("구를 선택하세요.");
+		}
+	}
+
+</script>
+</head>
+<body>
+	<h3> 동적으로 변하는 리스트 만들기 </h3>
+	<form name="myForm">
+		<fieldset>
+			<legend> select 객체 예제</legend>
+			<select name="city" onchange="select_city()">
+				<option value="">도시명을 선택하세요.</option>
+				<option value="서울">서울</option>
+				<option value="인천">인천</option>
+			</select>
+			<select name="gu" onchange="select_gu()">
+				<option value="">구를 선택하세요.</option>
+				<!-- <option value="강남구">강남구</option> -->
+			</select>
+		</fieldset>
+	</form>
+	
+</body>
+</html>

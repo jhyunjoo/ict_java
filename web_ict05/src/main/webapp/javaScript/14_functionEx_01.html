@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>함수 => 중요</title>
+<script type="text/javascript">
+
+	/* 
+		1) 기본형 함수정의
+			function 함수명() {
+				자바스크립트 코드;
+			}
+		
+		호출 : 함수명();
+	*/
+	
+	let count = 0;
+	function myFunc() {
+		count++;
+		document.write("기본함수 : " + count + "<br>");
+	}
+	
+	// 호출 : 함수명();
+	myFunc();	// 기본함수 : 1
+	myFunc();	// 기본함수 : 2
+	
+	
+	/* 
+		2) 익명함수 정의 :함수명이 없는 경우 => 중요
+			let 함수명 = funtion() {
+						  자바스크립트 코드;
+					   };
+					   
+		호출 : 함수명();
+	*/
+	count = 0;
+	let theFunc = function() {
+					count++;
+					document.write("익명함수 : " + count + "<br>");
+				  };
+				  
+	theFunc();	// 익명함수 : 1
+	theFunc();	// 익명함수 : 2
+	
+</script>
+</head>
+<body>
+
+</body>
+</html>

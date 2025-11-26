@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>속성선택자</title>
+<style>
+	/* 속성선택자
+		6. [속성 $= 값] 선택자 - 특정 값으로 끝나는 속성을 가진 요소를 찾아 스타일 적용하기
+		=> 이미지 12장
+	 */
+	 ul {
+		border : 1px solid black;
+		width: 500px;	 
+	 }
+	 
+	 ul li {
+	 	display : inline-block;
+	 	margin: 10px
+	 }
+	 
+	 a[href $= "hwp"] {
+		background : url(../images/css3/12장/hwp_icon.gif) center right no-repeat;
+		padding-right: 25px;
+	}
+	
+	a[href $= "xls"] {
+		background : url(../images/css3/12장/excel_icon.gif) center right no-repeat;
+		padding-right: 25px;
+	}
+	
+	a {
+		text-decoration: none;
+	}
+	 
+</style>
+</head>
+<body>
+
+	<h3>6. [속성 $= 값] 선택자 - 특정 값으로 끝나는 속성을 가진 요소를 찾아 스타일 적용하기</h3>
+	
+	<ul>
+		<li><a href="intro.hwp">hwp 파일</a></li>
+		<li><a href="intro.xls">엑셀 파일</a></li>	
+	</ul>
+
+</body>
+</html>

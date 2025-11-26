@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>직접선택자 - 그룹 선택자</title>
+<!-- 1. 다운로드 방식으로 연동하기 -->
+<script type="text/javascript" src="js/jquery-3.7.1.min.js"></script>
+<script type="text/javascript">
+	//$("css 선택자").css("스타일 속성명", "값")
+	//				.css("스타일 속성명2", "값2")
+	//				.css("스타일 속성명3", "값3");
+	$(function() {
+		// h2, class="title"
+		// border(3px solid brown), background(linen), color(pink)
+		$("h2, .title").css("border", "3px solid brown")
+						.css("background", "linen")
+						.css("color", "pink");
+	});
+</script>
+</head>
+<body>
+	<h2> 제이쿼리 </h2>
+	<h3 class="title"> 선택자 </h3>
+	<h4> 선택자 </h4>
+	<h4> 직접선택자 </h4>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>속성선택자</title>
+<style>
+	/* 속성선택자
+		4. [속성 |= 값] 선택자 - 특정 값이 포함된 속성을 가진 요소를 찾아 스타일 적용하기
+		=> 이미지 12장
+	 */
+	 ul {
+		border : 1px solid black;
+		width: 500px;	 
+	 }
+	 
+	 ul li {
+	 	display : inline-block;
+	 	margin: 20px
+	 }
+	 
+	a[title |= "us"] {
+		background : url(../images/css3/12장/us.png) no-repeat left center;
+		padding: 5px 25px;
+	}
+	
+	a[title |= "jap"] {
+		background : url(../images/css3/12장/jp.png) no-repeat left center;
+		padding: 5px 25px;
+	}
+	
+	a {
+		text-decoration: none;
+	}
+	 
+</style>
+</head>
+<body>
+
+	<h3>4. [속성 |= 값] 선택자 - 특정 값이 포함된 속성을 가진 요소를 찾아 스타일 적용하기</h3>
+	
+	<ul>
+		<li>외국어서비스: </li>	
+		<li><a href="#" title="us">영어</a></li>
+		<li><a href="#" title="us-english">영어</a></li>
+		<li><a href="#" title="japanese">일본어</a></li>	
+	</ul>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+#Tomcat publish data
+#Thu Aug 07 16:40:47 KST 2025
+org.eclipse.jst.jee.server\:jsp_ict05=C\:\\apache-tomcat-9.0.106\\wtpwebapps\\jsp_ict05
+org.eclipse.jst.jee.server\:jsp_ict05_re=C\:\\apache-tomcat-9.0.106\\wtpwebapps\\jsp_ict05_re
+org.eclipse.jst.jee.server\:jsp_mvcAjax_ict05=C\:\\apache-tomcat-9.0.106\\wtpwebapps\\jsp_mvcAjax_ict05
+org.eclipse.jst.jee.server\:jsp_pj_ict05=C\:\\apache-tomcat-9.0.106\\wtpwebapps\\jsp_pj_ict05
+org.eclipse.jst.jee.server\:web_ict05=C\:\\apache-tomcat-9.0.106\\wtpwebapps\\web_ict05
+org.eclipse.jst.jee.server\:web_ict05_re=C\:\\apache-tomcat-9.0.106\\wtpwebapps\\web_ict05_re

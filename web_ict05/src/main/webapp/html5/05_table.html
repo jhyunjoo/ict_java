@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>요안도라 객실</title>
+<style>
+/* 구글 =>  RGC 색상표 https://hexa-coding.tistory.com/34 */
+	th, td {
+		padding: 10px; /* 안쪽여백 : 10px */
+		color: #006400; /* 글자색 */
+	}
+
+	thead {
+		background-color: lightgray; /* 배경색 */
+	}
+</style>
+</head>
+<body>
+
+	<!-- 
+		colspan : 열 합치기
+		rowspan : 행 합치기
+	 -->
+	<!-- 
+      <thead> ~ </thead> : 제목 셀 그룹
+      <tbody> ~ </tbody> : 본문 셀 그룹
+      <tfoot> ~ </tfoot> : 요약 셀 그룹
+      <col>, <colgroup> : 열끼리 묶어 스타일 지정
+      
+      정렬 - 가로
+         <td align="left" | "right" | "center">
+      정렬 - 세로
+         <td valign="top" | "middle" | "bottom">
+    -->
+
+	<h3>요안도라 객실</h3>
+
+	<table border="2" width="600px">
+		<colgroup>
+			<!-- col 개수대로 지정 -->
+			<col style="background-color: lightgray">
+			<col span="2" style="background-color: lightcyan">
+			<col style="background-color: mistyrose">
+		</colgroup>
+		<thead>
+			<tr>
+				<th>방 이름</th>
+				<th>대상</th>
+				<th>크기</th>
+				<th>가격</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td rowspan="2" align="center">1</td>
+				<td align="center">2</td>
+				<td align="center">3</td>
+				<td align="center">4</td>
+			</tr>
+			<tr>
+				<td align="center">6</td>
+				<td align="center">7</td>
+				<td align="center">8</td>
+			</tr>
+		</tbody>
+		<tfoot>
+			<tr>
+				<td align="center">9</td>
+				<td colspan="2" align="center">10</td>
+				<td align="center">11</td>
+			</tr>
+		</tfoot>
+	</table>
+	<br>
+	<table border="1" width="600ox">
+		<!-- 제목 셸 그룹 -->
+		<thead>
+			<tr>
+				<th>방 이름</th>
+				<th>대상</th>
+				<th>크기</th>
+				<th>가격</th>
+			</tr>
+		</thead>
+		<!-- 본문 셀 그룹 -->
+		<tbody>
+			<tr>
+				<th>유채방</th>
+				<td>여성 도미토리</td>
+				<td rowspan="3">4인실</td>
+				<td rowspan="4">1인 20,000원</td>
+			</tr>
+			<tr>
+				<th rowspan="2" align="center" valign="middle">동백방</th>
+				<td>동성 도미토리</td>
+			</tr>
+			<tr>
+				<td>가족 1팀</td>
+			</tr>
+			<tr>
+				<th>천혜향방</th>
+				<td>-</td>
+				<td>2인실</td>
+			</tr>
+		</tbody>
+		<!-- 요약 셀 그룹 -->
+		<tfoot>
+			<tr>
+				<th colspan="4" style="background-color: darkgray">바깥채 전체를
+					렌트합니다</th>
+			</tr>
+		</tfoot>
+	</table>
+
+</body>
+</html>

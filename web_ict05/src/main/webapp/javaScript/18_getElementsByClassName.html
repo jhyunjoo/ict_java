@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>getElementsByClassName</title>
+<script type="text/javascript">
+	/* 
+		 직접 접근
+		 document.getElementById("id명"); => id명을 이용해서 직접 접근
+		 document.getElementsByTagName(태그); => 태그 이용해서 직접 접근
+		 document.getElementsByName(태그의 name); => 태그의 name 이용해서 직접 접근
+		 document.getElementsByClassName("class명"); => class 속성을 이용해서 직접 접근
+	 */
+	 
+	function load() {
+		// alert("로그인");
+		// class 속성을 이용해서 직접 접근 - input 태그의 value값들을 alert창으로 뿌리기 => 배열명.value
+		let inputArr = document.getElementsByClassName("inputClass");
+		for (let i = 0; i < inputArr.length; i++) {
+			alert(inputArr[i].value);
+		}
+	}
+</script>
+</head>
+<body onload = "load()">
+	<h3> 로그인 </h3>
+	아이디 : <input type="text" id = "userId" class="inputClass" value="hong"><br>
+	비밀번호 : <input type="password" id = "userPWD" class="inputClass" value="1234"><br>
+
+	<input type="button" class="inputClass" value="로그인">
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>회원가입폼 - validation check(매우 중요)</title>
+<style> 
+   fieldset {
+      /* { 속성명: 속성값; } */
+      /* margin: 바깥여백,   padding: 안쪽여백 */
+      
+      max-width: 600px;   /* 최대폭 */   
+      margin: 15px 10px;   /* 상하여백 : 15px  좌우여백 :  10px*/   
+   }
+   
+   legend {
+      font-size: 18px;   /* 글자크기 */
+      font-weight: bold;   /* 글자굵기 */
+      color: blue;      /* 글자색 */
+   }
+   
+   label {
+      font-size: 18px;   /* 글자크기 */
+      font-weight: bold;   /* 글자굵기 */
+      width: 120px;      /* 너비 */
+   }
+   
+   table, th, td {
+      border: 1px solid black;   /* 1px 실선 테두리색 */
+      border-collapse: collapse;  /* 중복되는 테두리를 한줄로 표시 */
+   }
+   
+   th, td {
+      /* 셀테두리와 내용사이의 여백 */
+      padding: 10px;
+   }
+</style>
+
+<script type="text/javascript">
+
+	function inputChk() {
+		// alert("회원가입");
+		// 아이디 입력 확인
+		// document.폼이름.input명.value
+		if(!document.signIn.user_id.value) {
+			alert("아이디 입력!!");	
+			document.signIn.user_id.focus();
+			return false;	// 동작중지
+		} 
+		// 비밀번호 입력 확인
+		if(!document.signIn.user_password.value) {
+			alert("비밀번호 입력!!");
+			document.signIn.user_password.focus();
+			return false;
+		} 
+		// 비밀번호(확인) 입력 확인
+		if(!document.signIn.user_rePassword.value) {
+			alert("비밀번호(확인) 입력!!");
+			document.signIn.user_rePassword.focus();
+			return false;
+		} 
+		// 비밀번호 불일치
+		if(document.signIn.user_password.value != document.signIn.user_rePassword.value){
+			alert("비밀번호 불일치!!");
+			document.signIn.user_rePassword.value = "";
+			document.signIn.user_rePassword.focus();
+			return false;
+		}
+		// 이메일 입력 확인
+		if(!document.signIn.user_email.value) {
+			alert("이메일 입력!!");
+			document.signIn.user_email.focus();
+			return false;
+		}
+		
+		document.signIn.submit();	// Enter로 이동은 못하나 탭키로 이동가능
+	}
+
+</script>
+</head>
+<body onload="document.signIn.user_id.focus()">
+	<!-- onsubmit : submit(전송)할때 이벤트 발생함.
+		 inputChk() => action에서 서버로 입력값들을 전송시에 inputChk()로 
+		 호출한 함수내에서 false값이 리턴되면 에러가 발생한 것이므로 동작을 중지한다.
+		 정상이면 폼에서 입력한 값들을 서버로 전송, action에서 지정한 페이지로 결ㄷ과들을 출력한다.
+	-->
+	<form name="signIn" action="20_form_next.html" method="post">
+		<!--  onsubmit="return inputChk()">	--><!-- button type="submit" 일 때  -->
+		<fieldset>
+			<legend> 회원가입 </legend>
+			<table>
+				<tr>
+					<!-- input name = DTO의 멤버변수 == 테이블의 컬럼명 -->
+					<td align="right"><label for ="userID"> 아이디 : </label></td>
+					<td><input type="text" id ="userID" name="user_id" size="30"></td>
+				</tr>
+				<tr>
+					<td align="right"><label for="userPassword"> 비밀번호 : </label></td>
+					<td><input type="password" id="userPassword" name="user_password" size="30"></td>
+				</tr>
+				<tr>
+					<td align="right"><label for="userReassword"> 비밀번호(확인) : </label></td>
+					<td><input type="password" id="userRePassword" name="user_rePassword" size="30"></td>
+				</tr>
+				<tr>
+					<td align="right"><label for="userEmail"> 이메일 : </label></td>
+					<td><input type="email" id="userEmail" name="user_email" size="50"></td>
+				</tr>
+				<tr>
+					<td colspan="2">
+					<br>
+					<div align="center">
+						<!-- type=submit(전송) : 폼에서 입력한 값들을 서버로 전송, DB, action에서 지정한 페이지로 결과들을 출력 -->
+						<input type="button" value="회원가입" onclick="inputChk()">
+						<!-- <input type="submit" value="회원가입"> -->
+						<input type="reset" value="가입취소">
+					</div>
+					</td>
+				</tr>
+			</table>
+		</fieldset>
+	</form>
+</body>
+</html>

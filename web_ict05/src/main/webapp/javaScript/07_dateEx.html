@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>내장 객체 - date</title>
+<script type="text/javascript">
+	/*
+		자바 : 클래스명 참조변수 = new 클래스명();
+		자바스크립트 : let 참조변수 = new 클래스명();
+		
+		let 참조변수 = new Date();
+		let 참조변수 = new Date("년/월/일");
+		
+		참조변수.getFullYear();   // 현재년도 가져오기
+		참조변수.getMonth();      // 현재월 가져오기, (현재월 -1)값으로 가져옴
+		참조변수.getDate();       // 현재일 가져오기
+		참조변수.getDay();        // 현재요일 가져오기(일요일:0 ~ 토요일:6)
+		참조변수.getHours();  참조변수.getMinutes(); 참조변수.getSeconds();  // 시분초 가져오기
+		참조변수.getMilliSeconds();  // 밀리초 가져오기
+		참조변수.toLocaleString();   // 로컬표현의 문자열로 시간 가져오기
+	*/
+	
+	let today = new Date();
+	let nowYear = today.getFullYear();	// 현재년도 가져오기
+	let nowMonth = today.getMonth();	// 현재월 가져오기(현재월 - 1)
+	let nowDate = today.getDate();		// 현재일 가져오기
+	let nowDay = today.getDay();		// 0(일요일) 1(월요일)
+	
+	document.write("<h3> 오늘 날짜 정보	</h3>");
+	document.write("현재 시간 : " + today.toUTCString() + "<br>");
+	document.write("현재 년도 : " + nowYear + "<br>");
+	document.write("현재 월 : " + (nowMonth + 1) + "<br>");
+	document.write("현재 일 : " + nowDate + "<br>");
+	
+	switch(nowDay) {
+		case 0:
+			document.write("현재 요일 : 일요일 <br>");
+			break;
+		case 1:
+			document.write("현재 요일 : 월요일 <br>");
+			break;
+		case 2:
+			document.write("현재 요일 : 화요일 <br>");
+			break;
+		case 3:
+			document.write("현재 요일 : 수요일 <br>");
+			break;
+		case 4:
+			document.write("현재 요일 : 목요일 <br>");
+			break;
+		case 5:
+			document.write("현재 요일 : 금요일 <br>");
+			break;
+		case 6:
+			document.write("현재 요일 : 토요일 <br>");
+			break;
+		default:
+			document.write("알 수 없음");
+	}
+
+</script>
+</head>
+<body>
+
+</body>
+</html>
